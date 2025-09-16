@@ -1,0 +1,8 @@
+create a repository in github and copy url
+create a folder in descktop and open it 
+create a file and write a text
+initialize the git and check the status (git init)
+add the file to staging area (git add .)
+commit the version  (git commit -m "my first commit)
+remote add repo urlif branch is master change it to main (git branch -m main)
+push the commited file to the repository(git push -u origin main)
